@@ -10,7 +10,7 @@ The *AxisVM Export* plugin communicates with AxisVM through its [COM interface](
 * [Rhinoceros version 6](https://www.rhino3d.com/download)
 * Grasshopper 1.0.0005 (included in Rhinoceros 6)
 
-## Download
+## Installation
 Install Rhinoceros 6 and AxisVM X4. AxisVM COM server has to be registered within the operating system. Registration makes AxisVM COM objects available for other programs. COM server is registered after installation of AxisVM. Older versions of AxisVM must be unregistered first. See details in the [AxisVM COM Server Reference Guide](http://ftp2.myaxisvm.com/downloads.axisvm/com/axisvm_com%209.3.pdf).
 
 Download the *GHtoAxisVM.gha* file from the [latest release](http://www.food4rhino.com/app/axisvm-export). Drag-and-drop this file into the Grasshopper canvas. Alternatively, place the gha file in the Grasshopper components folder. You can find this folder through the Grasshopper menu by clicking on File, Special Folders, Components Folder.
