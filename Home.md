@@ -6,12 +6,12 @@ The *AxisVM Export* Grasshopper plugin enables creating structural models and ex
 The *AxisVM Export* plugin communicates with AxisVM through its [COM interface](http://axisvm.eu/axisvm_products_programming.html). The export requires that AxisVM and Rhinoceros+Grasshopper programs are all installed on the same computer. After starting the export, AxisVM will automatically launch, showing the exported model.
 
 ## Prerequisites
-* [AxisVM 4](www.axisvm.eu)
+* [AxisVM X4](www.axisvm.eu)
 * [Rhinoceros version 6](https://www.rhino3d.com/download)
 * Grasshopper 1.0.0005 (included in Rhinoceros 6)
 
 ## Download
-Install Rhino 6 and AxisVM 4. AxisVM COM server has to be registered within the operating system. Registration makes AxisVM COM objects available for other programs. COM server is registered after installation of AxisVM. Older versions of AxisVM must be unregistered first. See details in the [AxisVM COM Server Reference Guide](http://ftp2.myaxisvm.com/downloads.axisvm/com/axisvm_com%209.3.pdf).
+Install Rhinoceros 6 and AxisVM X4. AxisVM COM server has to be registered within the operating system. Registration makes AxisVM COM objects available for other programs. COM server is registered after installation of AxisVM. Older versions of AxisVM must be unregistered first. See details in the [AxisVM COM Server Reference Guide](http://ftp2.myaxisvm.com/downloads.axisvm/com/axisvm_com%209.3.pdf).
 
 Download the *GHtoAxisVM.gha* file from the [latest release](http://www.food4rhino.com/app/axisvm-export). Drag-and-drop this file into the Grasshopper canvas. Alternatively, place the gha file in the Grasshopper components folder. You can find this folder through the Grasshopper menu by clicking on File, Special Folders, Components Folder.
 
