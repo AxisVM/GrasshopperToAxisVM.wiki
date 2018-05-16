@@ -19,7 +19,7 @@ Restart Rhino and open Grasshopper. There should be a new tab in Grasshopper nam
 
 In case you don't see the tab, go to Grasshopper components folder, right click on *GHtoAxisVM.gha*, select properties and click on Unblock.
 
-Download the example files.
+Download the [example files](http://www.food4rhino.com/app/axisvm-export).
 
 ## Export options
 Currently, models with straight lines can be exported from Grasshopper. There are two available exporting options:
