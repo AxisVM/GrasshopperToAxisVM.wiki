@@ -29,6 +29,8 @@ Currently, models with straight lines can be exported from Grasshopper. There ar
 ## Defining a line element
 The group name, element type (truss, beam, rib), material property, and cross-section should all be defined as strings. The group name helps to distinguish elements in Grasshopper. Any group name can be given (e.g. beams, columns) and this will not influence the AxisVM model. The material property and the cross-section have to be chosen from the AxisVM type libraries (see restrictions below). It is essential that the exact names are given in the strings.
 
+![alt text](https://github.com/AxisVM/GrasshopperToAxisVM/blob/master/Documentation/images/create%20and%20export%20line%20member.jpeg)
+
 Currently, the following types can be used from the AxisvM libraries:
 * material property: according to the Eurocodes (from AxisVM material library);
 * cross-section: I, hollow (pipe, box), solid round and rectangular cross-sections (from AxisVM cross-section library).
@@ -40,3 +42,5 @@ All the models are exported in meters, irrelevant of the Rhino settings.
 The Overview.gh demonstrates the use of all the components. It shows how to create and export a simple beam and a more complex parametric 3D gridshell structure.
 
 One of the main advantages of linking AxisVM with Grasshopper is that in Grasshopper, it is possible to create parametric models (templates) easily. For example, the geometry of a truss can be defined by its span, height, and structural layout parameters. Example GH template files are FrameTemplate.gh and TrussTemplate.gh. 
+
+![alt text](https://github.com/AxisVM/GrasshopperToAxisVM/blob/master/Documentation/images/export%20gridshell%20to%20AxisVM.png)
