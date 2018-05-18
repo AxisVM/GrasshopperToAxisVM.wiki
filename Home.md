@@ -36,7 +36,7 @@ Currently, the following types can be used from the AxisvM libraries:
 * cross-section: I, hollow (pipe, box), solid round and rectangular cross-sections (from AxisVM cross-section library).
 
 ## Units
-All the models are exported in meters, irrelevant of the Rhino settings.
+All the models are exported in meters, regardless of the Rhino settings.
 
 ## Examples and templates
 The Overview.gh demonstrates the use of all the components. It shows how to create and export a simple beam and a more complex parametric 3D gridshell structure.
