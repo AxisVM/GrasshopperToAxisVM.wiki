@@ -6,7 +6,7 @@ The *AxisVM Export* Grasshopper plugin enables creating structural models and ex
 The *AxisVM Export* plugin communicates with AxisVM through its [COM interface](http://axisvm.eu/axisvm_products_programming.html). The export requires that AxisVM and Rhinoceros+Grasshopper programs are all installed on the same computer. After starting the export, AxisVM will automatically launch, showing the exported model.
 
 ## Prerequisites
-* [AxisVM X4](www.axisvm.eu)
+* [AxisVM X4](https://axisvm.eu/index.html)
 * [Rhinoceros version 6](https://www.rhino3d.com/download)
 * Grasshopper 1.0.0005 (included in Rhinoceros 6)
 
